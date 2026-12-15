@@ -38,3 +38,39 @@ watchlist_aset = ["Bitcoin", "Ethereum", "Solana"]
 #contoh
 rasio_fibonacci = (0.382, 0.5, 0.618, 0.786)
 # Program akan error kalau kamu mencoba mengubah angka 0.618 di atas
+#Struktur Data
+#Kamu baru belajar 2 dari 4 "lemari".
+#C. Dictionary { ... } (Lemari berlabel): menyimpan data berpasangan kunci: nilai.
+posisi = {"aset": "Solana", "jumlah": 10, "harga_beli": 145.75}
+print(posisi["aset"])        # Solana
+posisi["jumlah"] = 15        # ubah nilai
+#D. Set { ... } (Lemari tanpa duplikat): isinya unik dan tidak berurutan.
+tag = {"defi", "layer1", "defi"}   # hasilnya {"defi", "layer1"}
+#Cara memakai List: append(), remove(), indexing watchlist_aset[0], slicing [1:3].
+#2. Operator
+#Aritmatika: + - * / // % **
+#Perbandingan: == != > < >= <=
+#Logika: and, or, not
+nilai_sekarang = jumlah_koin * 160.5
+untung = nilai_sekarang - (jumlah_koin * harga_beli)
+#3. Percabangan (if / elif / else)
+#Program bisa mengambil keputusan.
+if untung > 0:
+    print("Profit")
+elif untung == 0:
+    print("Impas")
+else:
+    print("Rugi")
+#Perhatikan indentasi (spasi di awal baris), karena di Python itu wajib.
+#4.Perulangan (Loop)
+for koin in watchlist_aset:
+    print("Memantau:", koin)
+saldo = 100
+while saldo < 200:
+    saldo = saldo * 1.1
+#Pelajari juga range(), break, continue.
+#5.Fungsi (def)
+#Potongan kode yang bisa dipakai berulang.
+def hitung_untung(jumlah, harga_beli, harga_sekarang):
+    return jumlah * (harga_sekarang - harga_beli)
+print(hitung_untung(10, 145.75, 160.5))
