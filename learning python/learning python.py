@@ -74,3 +74,11 @@ while saldo < 200:
 def hitung_untung(jumlah, harga_beli, harga_sekarang):
     return jumlah * (harga_sekarang - harga_beli)
 print(hitung_untung(10, 145.75, 160.5))
+#Input dari Pengguna & Format String
+nama = input("Nama aset: ")
+print(f"Aset {nama} dengan harga {harga_beli:.2f}")   # f-string
+#7. Penanganan Error
+try:
+    angka = float(input("Harga: "))
+except ValueError:
+    print("Input harus berupa angka")
